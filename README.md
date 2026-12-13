@@ -106,6 +106,7 @@ Import the HTML file into your browser to get this exact hierarchy, or browse MO
 - Maltego CE — <https://www.maltego.com/>
 - DTMF Encoder/Decoder — <https://audiotools.codeberg.page/dtmf.html>
 - Pentester OSINT Toolbox — <https://pentester.com/>
+- UserSearch — <https://usersearch.com/> — Username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid.
 
 ## 17  Web (Client/Proxy)
 - Burp Suite Community — <https://portswigger.net/burp>
